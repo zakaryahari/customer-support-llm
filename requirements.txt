@@ -1,0 +1,34 @@
+# Data processing
+datasets
+pandas
+numpy
+scikit-learn
+
+# NLP
+nltk
+
+# Visualization
+matplotlib
+seaborn
+
+# LLM and fine-tuning
+transformers
+accelerate
+peft
+trl
+sentencepiece
+
+# Evaluation
+evaluate
+sacrebleu
+rouge-score
+bert-score
+
+# Jupyter
+jupyterlab
+ipywidgets
+
+# Application
+streamlit
+openai
+requests
