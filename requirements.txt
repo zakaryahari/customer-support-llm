@@ -32,3 +32,5 @@ ipywidgets
 streamlit
 openai
 requests
+
+bitsandbytes
