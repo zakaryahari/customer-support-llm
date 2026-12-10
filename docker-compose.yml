@@ -3,11 +3,16 @@ services:
   jupyter:
     build: .
     container_name: llm-jupyter
+
+    gpus: all
+
     ports:
       - "127.0.0.1:8889:8888"
+
     volumes:
       - .:/app
       - huggingface_cache:/root/.cache/huggingface
+
     command: >
       jupyter lab
       --ip=0.0.0.0
@@ -22,10 +27,13 @@ services:
     container_name: llm-streamlit
     profiles:
       - app
+
     ports:
       - "127.0.0.1:8501:8501"
+
     volumes:
       - .:/app
+
     command: >
       streamlit run app/app.py
       --server.address=0.0.0.0
