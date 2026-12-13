@@ -29,8 +29,7 @@ jupyterlab
 ipywidgets
 
 # Application
-streamlit
-openai
+-r app/requirements.txt
 requests
 
 bitsandbytes
